@@ -1,0 +1,14 @@
+name = "padovan"
+version = "0.1.0"
+defaultTargets = ["Padovan", "Audit"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "Padovan"
+
+[[lean_lib]]
+name = "Audit"

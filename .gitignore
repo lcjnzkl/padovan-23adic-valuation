@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*$py.class
+lean/.lake/
+extensions_render.typ
+.DS_Store
+Thumbs.db
