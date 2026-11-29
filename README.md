@@ -1,8 +1,10 @@
 # Padovan 23-adic Branch Isometry & Factorial Products
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24654001.svg)](https://doi.org/10.5281/zenodo.24654001)
+
 Complete 23-adic branch isometry for the Padovan sequence ($P_0 = P_1 = P_2 = 1$, $P_{n+3} = P_{n+1} + P_n$ for all $n \in \mathbb{Z}$), full classification of Padovan numbers equal to products of factorials over $\mathbb{Z}$, a finite branch-isometry note for cubic recurrences, and a **Lean 4 / Mathlib (`v4.36.0`)** formalization.
 
-For the detailed Chinese guide and revision notes, see [README.txt](README.txt).
+Archive DOI (v0.1.0): [10.5281/zenodo.24654001](https://doi.org/10.5281/zenodo.24654001). For the detailed Chinese guide and revision notes, see [README.txt](README.txt).
 
 ## Main Results
 
