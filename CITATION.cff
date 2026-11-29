@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or research note, please cite it as below."
+type: software
+title: "Padovan 23-adic Branch Isometry & Factorial Products (with Lean 4 Formalization)"
+version: "0.1.0"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/lcjnzkl/padovan-23adic-valuation"
+authors:
+  - family-names: "Luke6B"
+keywords:
+  - Padovan sequence
+  - p-adic valuation
+  - 23-adic isometry
+  - products of factorials
+  - Diophantine equations
+  - Lean 4
+  - formal verification

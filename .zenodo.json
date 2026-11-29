@@ -1,0 +1,22 @@
+{
+  "title": "Padovan 23-adic Branch Isometry & Factorial Products (with Lean 4 Formalization)",
+  "description": "AI-assisted research notes (v0.1.0, not peer reviewed) proving complete 23-adic branch isometry for the Padovan sequence (P_0=P_1=P_2=1, P_{n+3}=P_{n+1}+P_n over all integers), classifying all integer-indexed Padovan numbers equal to products of factorials (values 1, 2, 4, 12, 16 across 18 indices), and giving finite branch-isometry criteria for cubic recurrences. Accompanied by exact Python certificates and a Lean 4 / Mathlib4 (v4.36.0) formalization (unconditional for 23-adic branch isometry and non-negative factorial products; explicitly parameterized by Bravo36 for negative indices).",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Luke6B"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Padovan sequence",
+    "p-adic valuation",
+    "23-adic isometry",
+    "products of factorials",
+    "Diophantine equations",
+    "Chebyshev certificate",
+    "Lean 4",
+    "formal verification"
+  ],
+  "access_right": "open"
+}
